@@ -1,0 +1,39 @@
+# Dependencies
+vendor/
+
+# Composer
+composer.lock
+
+# Environment
+.env
+.env.*.local
+
+# IDEs and editors
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and caches
+*.log
+.phpunit.result.cache
+build/
+coverage/
+logs/
+tmp/
+cache/
+
+# Generated public assets
+public/hot
+public/storage
+
+# Other
+.history/
+.vagrant/
